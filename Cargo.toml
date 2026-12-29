@@ -1,17 +1,19 @@
 [package]
 name = "easy-cmd"
-version = "0.1.1"
+version = "0.2.0"
 authors = ["Tamas Kis"]
 edition = "2024"
 description = "Simple interfaces for running CLI commands from Rust."
 documentation = "https://docs.rs/easy-cmd"
 repository = "https://github.com/tamaskis/easy_cmd"
 license = "MIT OR Apache-2.0"
+keywords = ["command", "cli", "process", "shell", "subprocess"]
+categories = ["command-line-interface", "development-tools"]
 
 exclude = [".gitignore", ".github/", ".vscode/", "Cargo.lock", "book/"]
 
 [package.metadata.docs.rs]
-rustdoc-args = [ "--html-in-header", "src/docs-header.html" ]
+all-features = true
 
 [dependencies]
-shell-words = "1.1.0"
+shell-words = "1.1.1"
